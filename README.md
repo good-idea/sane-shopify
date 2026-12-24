@@ -1,5 +1,10 @@
 # Sane Shopify
 
+> [!IMPORTANT]
+> This project is now archived! And it has not been maintained in some years. This project began before Sanity released their Sanity Connect app for Shopify. This tool does have some more features, but you are probably better off using Sanity Connect or forking this repo for your own project.
+>
+> Thank you to the various contributors and folks adding issues!
+
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 
 [![All Contributors](https://img.shields.io/badge/all_contributors-8-orange.svg?style=flat-square)](#contributors-)
